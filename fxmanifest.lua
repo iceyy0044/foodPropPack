@@ -1,0 +1,16 @@
+fx_version 'cerulean'
+game 'gta5'
+
+this_is_a_map 'yes'
+
+data_file 'DLC_ITYP_REQUEST' 'stream/sprunk_cup_v2.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream/cola_cup.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream/chicken_wrap.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream/chicken_nuggets.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream/cheeseburger.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream/chicken_burger.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream/bacon_burger.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream/beef_jerky.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream/chocolate_cupcake.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream/vanilla_cupcake.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream/strawberry_cupcake.ytyp'
